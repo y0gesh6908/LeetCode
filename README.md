@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/y0gesh6908/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/y0gesh6908/LeetCode/tree/master/1616-split-two-strings-to-make-palindrome) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/y0gesh6908/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/y0gesh6908/LeetCode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/y0gesh6908/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/y0gesh6908/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/y0gesh6908/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/y0gesh6908/LeetCode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/y0gesh6908/LeetCode/tree/master/1616-split-two-strings-to-make-palindrome) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/y0gesh6908/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/y0gesh6908/LeetCode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/y0gesh6908/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/y0gesh6908/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
