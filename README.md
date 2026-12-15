@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/y0gesh6908/LeetCode/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/y0gesh6908/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/y0gesh6908/LeetCode/tree/master/0056-merge-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/y0gesh6908/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/y0gesh6908/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/y0gesh6908/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/y0gesh6908/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/y0gesh6908/LeetCode/tree/master/0053-maximum-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/y0gesh6908/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/y0gesh6908/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/y0gesh6908/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -416,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/y0gesh6908/LeetCode/tree/master/0053-maximum-subarray) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/y0gesh6908/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/y0gesh6908/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
